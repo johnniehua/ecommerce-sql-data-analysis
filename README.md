@@ -1,28 +1,28 @@
-# E-Commerce Sales & Customer Analytics using PostgreSQL
+# E-Commerce-Vertriebs- und Kundenanalyse mit PostgreSQL
 
-## Project Overview
-This project analyzes the UCI Online Retail II dataset (2010–2011) using PostgreSQL. It demonstrates SQL skills through data quality checks, sales analysis, product performance, customer analytics, monthly revenue trends, and RFM customer segmentation.
+## Projektübersicht
+Dieses Projekt analysiert den UCI-Datensatz „Online Retail II“ (2010–2011) mithilfe von PostgreSQL. Es demonstriert SQL-Kenntnisse anhand von Datenqualitätsprüfungen, Umsatzanalysen, Produktperformance, Kundenanalysen, monatlichen Umsatzentwicklungen und einer RFM-Kundensegmentierung.
 
-## Business Questions
-- How much positive-sales revenue was recorded?
-- Which countries and products generated the highest revenue?
-- How did revenue change month over month?
-- Which customers contributed the most revenue?
-- Which customer segments are most valuable or potentially at risk?
+## Geschäftliche Fragestellungen
+- Wie hoch war der erzielte Umsatz aus positiven Verkäufen?
+- Welche Länder und Produkte generierten den höchsten Umsatz?
+- Wie hat sich der Umsatz von Monat zu Monat entwickelt?
+- Welche Kunden haben am meisten zum Gesamtumsatz beigetragen?
+- Welche Kundensegmente sind besonders wertvoll oder möglicherweise abwanderungsgefährdet?
 
-## Dataset
-- Source: [UCI Machine Learning Repository – Online Retail II](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
-- Period: 2010–2011 worksheet
-- Imported staging rows: 541,910
-- Currency: GBP (£)
-- CSV filename used: `online_retail_2010_2011.csv`
+## Datensatz
+- Quelle: [UCI Machine Learning Repository – Online Retail II](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
+- Zeitraum: Tabellenblatt 2010–2011
+- Importierte Datensätze im Staging-Bereich: 541.910
+- Währung: GBP (£)
+- Verwendeter CSV-Dateiname: `online_retail_2010_2011.csv`
 
-The dataset is not included in this repository. See `data/README.md`.
+Der Datensatz ist nicht in diesem Repository enthalten. Weitere Informationen befinden sich in `data/README.md`.
 
-## Tools
-PostgreSQL, DBeaver, SQL, Git, and GitHub.
+## Verwendete Tools
+PostgreSQL, DBeaver, SQL, Git und GitHub.
 
-## Repository Structure
+## Repository-Struktur
 ```text
 ecommerce-sql-data-analysis/
 ├── data/README.md
@@ -39,46 +39,41 @@ ecommerce-sql-data-analysis/
 └── README.md
 ```
 
-## Data Preparation
-The original import is preserved in `staging_online_retail`. The cleaned analysis table is `online_retail_clean`. The cleaning step trims text, converts quantity to integer, parses invoice dates, converts prices to `NUMERIC(12,2)`, and retains missing Customer IDs as NULL.
+## Datenaufbereitung
+Der ursprüngliche Datenimport bleibt unverändert in der Tabelle `staging_online_retail` erhalten. Die bereinigte Analysetabelle heißt `online_retail_clean`.
 
-The SQL scripts assume both tables already exist in database `ecommerce_analysis`. The CSV was imported through DBeaver. Review comments before rerunning table-creation statements.
+Bei der Datenbereinigung werden Leerzeichen aus Textfeldern entfernt, Mengen in Ganzzahlen umgewandelt, Rechnungsdaten konvertiert, Preise in das Format `NUMERIC(12,2)` überführt und fehlende Kunden-IDs als NULL beibehalten.
 
-## Key Findings
-- Positive-sales revenue: **£10,666,702.54**
-- United Kingdom revenue: **£9,025,222.08** (approximately 84.6%)
-- Highest-revenue month: **November 2011 (£1,509,496.33)**
-- Highest-revenue regular product: **REGENCY CAKESTAND 3 TIER (£174,484.74)**
-- RFM customers with known Customer ID: **4,338**
-- Champions: **965 customers**, generating approximately **£5.82 million**
+Die SQL-Skripte setzen voraus, dass beide Tabellen bereits in der Datenbank `ecommerce_analysis` vorhanden sind. Der CSV-Import wurde über DBeaver durchgeführt. Vor dem erneuten Ausführen von Tabellenerstellungsbefehlen sollten die entsprechenden Kommentare und Hinweise überprüft werden.
 
-See `results/analysis_results.md` for detailed findings.
+## Wichtigste Ergebnisse
+- Umsatz aus positiven Verkäufen: **10.666.702,54 £**
+- Umsatz im Vereinigten Königreich: **9.025.222,08 £** (ca. 84,6 %)
+- Umsatzstärkster Monat: **November 2011 (1.509.496,33 £)**
+- Umsatzstärkstes reguläres Produkt: **REGENCY CAKESTAND 3 TIER (174.484,74 £)**
+- RFM-Kunden mit vorhandener Kunden-ID: **4.338**
+- Champions: **965 Kunden**, die zusammen einen Umsatz von ca. **5,82 Millionen £** generierten.
 
-## SQL Skills Demonstrated
-Filtering, aggregations, GROUP BY, HAVING, sorting, date functions, CTEs, `LAG()`, `NTILE()`, `CASE WHEN`, and safe division with `NULLIF()`.
+Detaillierte Ergebnisse sind in `results/analysis_results.md` dokumentiert.
 
-## Analytical Definitions and Limitations
-1. Positive-sales revenue includes rows where invoice does not start with `C`, quantity > 0, and price > 0. It is not net revenue after returns.
-2. Cancellations and non-positive quantity/price rows are excluded from positive-sales analyses, not deleted.
-3. Missing Customer IDs remain in sales analysis but cannot be included in customer-level RFM.
-4. Product ranking excludes identified non-standard codes: `DOT`, `POST`, `M`, `m`, `AMAZONFEE`, `B`, and `S`.
-5. RFM uses fixed reference date **2011-12-10**.
-6. December 2011 is incomplete and should not be compared directly with full months.
-7. `NTILE(5)` creates approximately equal-sized groups; tied values can fall into different buckets at boundaries.
+## Demonstrierte SQL-Kenntnisse
+Filterung von Daten, Aggregationen, GROUP BY, HAVING, Sortierung, Datumsfunktionen, CTEs, `LAG()`, `NTILE()`, `CASE WHEN` sowie sichere Divisionen mithilfe von `NULLIF()`.
 
-## How to Run
-1. Create/connect to PostgreSQL database `ecommerce_analysis`.
-2. Import the 2010–2011 CSV worksheet into `staging_online_retail`.
-3. Verify staging column mapping.
-4. Review and run SQL files in numerical order.
-5. Save result exports or dashboard screenshots in the relevant folders.
+## Analytische Definitionen und Einschränkungen
+1. Der Umsatz aus positiven Verkäufen umfasst Datensätze, bei denen die Rechnungsnummer nicht mit `C` beginnt, die Menge größer als 0 ist und der Preis ebenfalls über 0 liegt. Es handelt sich nicht um den Nettoumsatz nach Berücksichtigung von Rücksendungen.
+2. Stornierungen sowie Datensätze mit nicht positiven Mengen oder Preisen werden bei der Analyse positiver Verkäufe ausgeschlossen, aber nicht gelöscht.
+3. Fehlende Kunden-IDs bleiben in der Umsatzanalyse erhalten, können jedoch nicht in die kundenbezogene RFM-Analyse einbezogen werden.
+4. Bei der Produktrangliste werden identifizierte Sondercodes ausgeschlossen: `DOT`, `POST`, `M`, `m`, `AMAZONFEE`, `B` und `S`.
+5. Für die RFM-Analyse wird das feste Referenzdatum **10.12.2011** verwendet.
+6. Der Dezember 2011 ist unvollständig und sollte daher nicht direkt mit vollständigen Monaten verglichen werden.
+7. `NTILE(5)` erstellt Gruppen mit ungefähr gleicher Anzahl an Datensätzen. Bei identischen Werten können Datensätze an den Gruppengrenzen unterschiedlichen Gruppen zugeordnet werden.
 
-## Future Improvements
-- Validate keys and build a normalized data model.
-- Analyze returns and cancellations separately.
-- Add customer cohort and retention analysis.
-- Build a Power BI or Tableau dashboard.
-- Investigate unusual high-quantity transactions.
+## Ausführung des Projekts
+1. Eine Verbindung zur PostgreSQL-Datenbank `ecommerce_analysis` erstellen und herstellen.
+2. Das CSV-Tabellenblatt für den Zeitraum 2010–2011 in die Tabelle `staging_online_retail` importieren.
+3. Die Zuordnung der Spalten im Staging-Bereich überprüfen.
+4. Die SQL-Dateien in numerischer Reihenfolge überprüfen und ausführen.
+5. Ergebnisexporte oder Screenshots des Dashboards in den entsprechenden Ordnern speichern.
 
-## Author
-SQL portfolio project developed as a practical demonstration of PostgreSQL and data analysis skills.
+## Autor
+SQL-Portfolio-Projekt, entwickelt als praxisorientierter Nachweis von Kenntnissen in PostgreSQL und Datenanalyse.
