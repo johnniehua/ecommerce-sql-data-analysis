@@ -9,8 +9,11 @@ Explore the interactive Power BI dashboard created for this project.
 ### Umsatz Analyse
 ![Power BI Dashboard](dashboard/Umsatz Analyse.png)
 
+![Power BI Dashboard](dashboard/Umsatz Analyse.png)
+![Power BI Dashboard](Umsatz Analyse.png)
 ### Kunden und RFM Analyse
 ![Power BI Dashboard](Kunden Analyse.png)
+![Power BI Dashboard](Umsatz Analyse.png)
 ---
 
 ## Projektübersicht
