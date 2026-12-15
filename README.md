@@ -7,7 +7,7 @@ Explore the interactive Power BI dashboard created for this project.
 **[Download the Power BI Dashboard (.pbix)](dashboard/ecommerce_dashboard.pbix)**
 
 ### Umsatz Analyse
-![Power BI Umsatzanalyse](dashboard/Umsatz%Analyse.png)
+![Power BI Umsatzanalyse](dashboard/Umsatz%20Analyse.png)
 
 
 ### Kunden und RFM Analyse
