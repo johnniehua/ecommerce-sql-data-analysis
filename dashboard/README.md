@@ -1,10 +1,11 @@
 # Dashboard
 
-Reserved for dashboard screenshots or exports.
+Dieser Ordner ist für Screenshots oder Exporte des Dashboards vorgesehen.
 
-Suggested pages:
-1. Sales Overview – revenue, orders, monthly trend, and country contribution.
-2. Product Performance – top products by revenue and units sold.
-3. Customer Analytics – top customers and RFM segment distribution.
+## Vorgeschlagene Dashboard-Seiten
 
-No dashboard has been created yet. Add screenshots after building one in Power BI, Tableau, or another tool.
+1. **Sales Overview (Umsatzübersicht)** – Umsatz, Bestellungen, monatliche Umsatzentwicklung und Umsatzanteile nach Ländern.
+2. **Product Performance (Produktanalyse)** – Top-Produkte nach Umsatz und verkaufter Stückzahl.
+3. **Customer Analytics (Kundenanalyse)** – Top-Kunden und Verteilung der RFM-Kundensegmente.
+
+Das Dashboard wurde mit Power BI erstellt. Füge hier Screenshots der fertigen Dashboard-Seiten ein, um die Ergebnisse deiner Analyse zu präsentieren.
