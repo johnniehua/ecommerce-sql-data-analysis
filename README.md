@@ -2,7 +2,7 @@
 
 ## 📊 Power BI Dashboard
 
-Explore the interactive Power BI dashboard created for this project.
+Erkunden sie das Power BI dashboard das für dieses Projekt erzeugt wurde
 
 **[Download the Power BI Dashboard (.pbix)](dashboard/ecommerce_dashboard.pbix)**
 
@@ -34,7 +34,7 @@ Dieses Projekt analysiert den UCI-Datensatz „Online Retail II“ (2010–2011)
 Der Datensatz ist nicht in diesem Repository enthalten. Weitere Informationen befinden sich in `data/README.md`.
 
 ## Verwendete Tools
-PostgreSQL, DBeaver, SQL, Git und GitHub.
+PostgreSQL, DBeaver, SQL, Git und GitHub, Power BI
 
 ## Repository-Struktur
 ```text
@@ -50,6 +50,9 @@ ecommerce-sql-data-analysis/
 │   └── 07_advanced_rfm_analysis.sql
 ├── results/analysis_results.md
 ├── dashboard/README.md
+│   ├── ecommerce_dashboard
+│   ├── Umsatz Analyse.png
+│   ├── Kunden Analyse.png
 └── README.md
 ```
 
@@ -88,6 +91,9 @@ Filterung von Daten, Aggregationen, GROUP BY, HAVING, Sortierung, Datumsfunktion
 3. Die Zuordnung der Spalten im Staging-Bereich überprüfen.
 4. Die SQL-Dateien in numerischer Reihenfolge überprüfen und ausführen.
 5. Ergebnisexporte oder Screenshots des Dashboards in den entsprechenden Ordnern speichern.
+6. Ergebnisse der Analyse in Power BI visuell Darstellen
+7. Alle Daten auf Github hochladen
+8. Repository mit Portfolio verbinden 
 
 ## Autor
 SQL-Portfolio-Projekt, entwickelt als praxisorientierter Nachweis von Kenntnissen in PostgreSQL und Datenanalyse.
