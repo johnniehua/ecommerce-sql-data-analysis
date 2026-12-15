@@ -10,11 +10,14 @@ Explore the interactive Power BI dashboard created for this project.
 
 ![Sales Overview](dashboard/Umsatz Analyse.png)
 dashboard/Umsatz Analyse.png
+![Power BI Dashboard](dashboard/powerbi_screenshot.png)
+
+
 
 ### Kunden und RFM Analyse
 
 ![Customer & RFM Analysis](dashboard/Kunden Analyse.png)
-
+![Power BI Dashboard](powerbi_screenshot.png)
 ---
 
 ## Projektübersicht
