@@ -1,5 +1,21 @@
 # E-Commerce-Vertriebs- und Kundenanalyse mit PostgreSQL
 
+## 📊 Power BI Dashboard
+
+Explore the interactive Power BI dashboard created for this project.
+
+**[Download the Power BI Dashboard (.pbix)](dashboard/ecommerce_dashboard.pbix)**
+
+### Umsatz Analyse
+
+![Sales Overview](dashboard/Umsatz Analyse.png)
+
+### Kunden und RFM Analyse
+
+![Customer & RFM Analysis](dashboard/Kunden Analyse.png)
+
+---
+
 ## Projektübersicht
 Dieses Projekt analysiert den UCI-Datensatz „Online Retail II“ (2010–2011) mithilfe von PostgreSQL. Es demonstriert SQL-Kenntnisse anhand von Datenqualitätsprüfungen, Umsatzanalysen, Produktperformance, Kundenanalysen, monatlichen Umsatzentwicklungen und einer RFM-Kundensegmentierung.
 
