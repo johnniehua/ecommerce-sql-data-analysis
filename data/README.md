@@ -1,7 +1,9 @@
-# Dataset Instructions
+# Hinweise zum Datensatz
 
-Download the **Online Retail II** dataset from the [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/502/online+retail+ii).
+Lade den Datensatz **Online Retail II** aus dem [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/502/online+retail+ii) herunter.
 
-Use the **2010–2011** worksheet and save/export it as `online_retail_2010_2011.csv`. The dataset is not committed to this repository.
+Verwende das Tabellenblatt **2010–2011** und speichere bzw. exportiere es als `online_retail_2010_2011.csv`. Der Datensatz selbst wird nicht in dieses GitHub-Repository hochgeladen.
 
-The DBeaver import used a semicolon (`;`) delimiter. Check delimiter, header, encoding, and column mapping. The staging table is expected to be named `staging_online_retail`.
+Beim Import in DBeaver wurde das Semikolon (`;`) als Trennzeichen verwendet. Überprüfe das Trennzeichen, die Kopfzeile, die Zeichenkodierung und die Spaltenzuordnung.
+
+Die Staging-Tabelle sollte den Namen `staging_online_retail` haben.
